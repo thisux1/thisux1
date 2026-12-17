@@ -9,12 +9,19 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <pre lang="bash"><code>$ thiago / explorando_agora
+      <pre lang="bash"><code>$ thiago / construindo_agora
 ------------------------------------------------
-• sistemas agênticos  workflows autônomos
-• interfaces          complexo → entendível
-• máquinas            software tocando hardware
-• infraestrutura      sistemas que sobrevivem</code></pre>
+• realiza.vc          responsável por tecnologia
+                      · mentoria
+                      engine e frontend da
+                      retrospectiva da mentoria
+• forseti/foundry     engenharia de harness,
+                      polimento frontend e
+                      otimização de performance
+                      próximo: buscar testadores
+                      pra refinar o produto
+• este portfólio      thisux.tech, em evolução
+                      contínua</code></pre>
     </td>
     <td width="50%" valign="top">
       <pre lang="bash"><code>$ thiago / quem_sou

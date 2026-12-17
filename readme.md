@@ -9,12 +9,18 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <pre lang="bash"><code>$ thiago / currently_exploring
+      <pre lang="bash"><code>$ thiago / currently_building
 ------------------------------------------------
-• agentic systems     autonomous workflows
-• interfaces          complex → understandable
-• machines            software touching hardware
-• infrastructure      systems that survive reality</code></pre>
+• realiza.vc          in charge of technology
+                      · mentorship
+                      engine and frontend of the
+                      mentorship retrospective
+• forseti/foundry     harness engineering,
+                      frontend polish and
+                      performance optimization
+                      next: find testers to
+                      refine the product
+• this portfolio      thisux.tech, ever-evolving</code></pre>
     </td>
     <td width="50%" valign="top">
       <pre lang="bash"><code>$ thiago / whoami
