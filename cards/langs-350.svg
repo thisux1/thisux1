@@ -12,7 +12,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Most Used Languages</title>
-        <desc id="descId">TypeScript: 32.44%, PHP: 19.05%, HTML: 18.76%, JavaScript: 17.16%, Python: 7.95%, CSS: 4.64%</desc>
+        <desc id="descId">TypeScript: 32.43%, PHP: 19.05%, HTML: 18.76%, JavaScript: 17.17%, Python: 7.95%, CSS: 4.64%</desc>
         <style><![CDATA[
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -228,18 +228,18 @@
     <g data-testid="composition-bar" class="composition" opacity="0" style="animation: compositionIn .8s cubic-bezier(.2,.7,.2,1) .15s forwards">
       <rect x="0" y="0" width="300" height="4" fill="#343039" opacity="0.55" />
       
-      <rect x="0" y="0" width="97.3164" height="4" fill="#3178c6" />
-      <rect x="97.3164" y="0" width="57.1579" height="4" fill="#4F5D95" />
-      <rect x="154.474" y="0" width="56.2915" height="4" fill="#e34c26" />
-      <rect x="210.766" y="0" width="51.4709" height="4" fill="#f1e05a" />
-      <rect x="262.237" y="0" width="23.8393" height="4" fill="#3572A5" />
-      <rect x="286.076" y="0" width="13.924" height="4" fill="#663399" />
+      <rect x="0" y="0" width="97.3041" height="4" fill="#3178c6" />
+      <rect x="97.3041" y="0" width="57.1507" height="4" fill="#4F5D95" />
+      <rect x="154.455" y="0" width="56.2844" height="4" fill="#e34c26" />
+      <rect x="210.739" y="0" width="51.5023" height="4" fill="#f1e05a" />
+      <rect x="262.241" y="0" width="23.8363" height="4" fill="#3572A5" />
+      <rect x="286.078" y="0" width="13.9223" height="4" fill="#663399" />
     </g>
     <g transform="translate(0, 17)"><line x1="0" y1="24" x2="300" y2="24" class="editorial-rule" /><line x1="0" y1="60" x2="300" y2="60" class="editorial-rule" /><line x1="0" y1="96" x2="300" y2="96" class="editorial-rule" /><line x1="0" y1="132" x2="300" y2="132" class="editorial-rule" /><line x1="0" y1="168" x2="300" y2="168" class="editorial-rule" /><line x1="0" y1="204" x2="300" y2="204" class="editorial-rule" /><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <rect x="0" y="4" width="10" height="10" fill="#3178c6" opacity="0.92" />
       <text data-testid="lang-name" x="19" y="13.5" class="serif" font-size="14" fill="#ece9df">TypeScript</text>
-      <text data-testid="lang-share" x="300" y="13" text-anchor="end" font-family="'Share Tech Mono',ui-monospace,'Fira Code',monospace" font-size="13.5" fill="#cbc6ba">32.44%</text>
+      <text data-testid="lang-share" x="300" y="13" text-anchor="end" font-family="'Share Tech Mono',ui-monospace,'Fira Code',monospace" font-size="13.5" fill="#cbc6ba">32.43%</text>
     </g>
   </g><g transform="translate(0, 36)">
     <g class="stagger" style="animation-delay: 600ms">
@@ -257,7 +257,7 @@
     <g class="stagger" style="animation-delay: 900ms">
       <rect x="0" y="4" width="10" height="10" fill="#f1e05a" opacity="0.92" />
       <text data-testid="lang-name" x="19" y="13.5" class="serif" font-size="14" fill="#ece9df">JavaScript</text>
-      <text data-testid="lang-share" x="300" y="13" text-anchor="end" font-family="'Share Tech Mono',ui-monospace,'Fira Code',monospace" font-size="13.5" fill="#cbc6ba">17.16%</text>
+      <text data-testid="lang-share" x="300" y="13" text-anchor="end" font-family="'Share Tech Mono',ui-monospace,'Fira Code',monospace" font-size="13.5" fill="#cbc6ba">17.17%</text>
     </g>
   </g><g transform="translate(0, 144)">
     <g class="stagger" style="animation-delay: 1050ms">
