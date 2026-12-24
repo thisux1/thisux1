@@ -12,13 +12,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch card SVGs
+      - name: Read the cards
         run: node snapshot-cards.mjs
+      - name: Draw them
+        run: node render-profile.mjs --cards
       - name: Commit if changed
         run: |
           git config user.name "thisux1"
           git config user.email "125291983+thisux1@users.noreply.github.com"
-          git add cards/
+          git add source/cards.json art/
           if git diff --cached --quiet; then
             echo "no changes"
           else

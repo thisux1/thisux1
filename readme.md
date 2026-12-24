@@ -1,220 +1,32 @@
-<div align="center">
-  <a href="#root"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./banner-mobile.svg?v=7#static"/><source media="(prefers-reduced-motion: reduce)" srcset="./banner.svg?v=23#static"/><source media="(max-width: 600px)" srcset="./banner-mobile.svg?v=7"/><img src="./banner.svg?v=23" alt="Thiago Araújo — Software Engineer & Builder" width="100%"/></picture></a>
-</div>
+<a href="https://thisux.tech"><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px), (prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/hero-dark.svg?v=5264e6cc"/><img src="./art/hero-light.svg?v=4ce16ae3" alt="Thiago Araújo"/></picture><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px), (prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/hero-dark.svg?v=5264e6cc#static"/><img src="./art/hero-light.svg?v=4ce16ae3#static" alt=""/></picture><picture><source media="(min-width: 601px) and (max-width: 767px), (min-width: 881px), (prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/hero-narrow-dark.svg?v=f2c98c35"/><img src="./art/hero-narrow-light.svg?v=6baf8b93" alt=""/></picture><picture><source media="(min-width: 601px) and (max-width: 767px), (min-width: 881px), (prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/hero-narrow-dark.svg?v=f2c98c35#static"/><img src="./art/hero-narrow-light.svg?v=6baf8b93#static" alt=""/></picture></a>
 
-<p align="center"><sub>🇧🇷 <a href="readme.pt-br.md">Versão em Português</a></sub></p>
+<p align="center"><sub><a href="readme.pt-br.md">Versão em português</a></sub></p>
 
-<br/>
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <pre lang="bash"><code>$ thiago / currently_building
-------------------------------------------------
-• realiza.vc          in charge of technology
-                      · mentorship
-                      engine and frontend of the
-                      mentorship retrospective
-• forseti/foundry     harness engineering,
-                      frontend polish and
-                      performance optimization
-                      next: find testers to
-                      refine the product
-• this portfolio      thisux.tech, ever-evolving</code></pre>
-    </td>
-    <td width="50%" valign="top">
-      <pre lang="bash"><code>$ thiago / whoami
-------------------------------------------------
-• builder   Thiago Araújo
-• based     São Paulo, Brazil
-• mode      curiosity → prototype → system
-• study     Engenharia da Computação, UNIVESP
-• outside   physics · cosmology · music</code></pre>
-    </td>
-  </tr>
-</table>
+<picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px), (prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/info-en-dark.svg?v=b5896899"/><img src="./art/info-en-light.svg?v=6ca74306" alt="Who I am: based in São Paulo, Brazil; studying Computer Engineering; outside, physics, cosmology and music. Building: realiza.vc, a mentoring platform; forseti, cross-checking orders; thisux.tech, always changing."/></picture><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px), (prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/info-en-dark.svg?v=b5896899#static"/><img src="./art/info-en-light.svg?v=6ca74306#static" alt=""/></picture><picture><source media="(min-width: 601px) and (max-width: 767px), (min-width: 881px), (prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/info-en-narrow-dark.svg?v=b08870c3"/><img src="./art/info-en-narrow-light.svg?v=4707cd6d" alt=""/></picture><picture><source media="(min-width: 601px) and (max-width: 767px), (min-width: 881px), (prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/info-en-narrow-dark.svg?v=b08870c3#static"/><img src="./art/info-en-narrow-light.svg?v=4707cd6d#static" alt=""/></picture>
 
 ## About me
 
-I'm Thiago. I build things mostly because I want to understand how they work.
+I'm Thiago. I build web systems from the database to the interface, AI agents and, now and then, hardware.
 
-Most projects start with a *"what if?"* and escalate from there. A web app turns into a payment system. A document parser turns into an asynchronous AI pipeline. A glove ends up flying a drone.
+I enjoy programming, even more when the result makes someone's life easier, sometimes my own. I tend to take part in the whole project, from talking to the people who will use it to the deploy.
 
-I like working on the boundaries between things: product and engineering, software and hardware, deterministic systems and AI. That usually means following a problem all the way down: architecture, data, APIs, interfaces, infrastructure, failure modes, and whatever else gets in the way.
-
-I'm especially interested in agents, automation, intelligent systems, and tools that make complicated machinery feel simple.
-
-Outside software, it's usually physics, cosmology, psychology, philosophy, photography and music.
-
-> Mostly, I like making ideas real.
-
----
+Looking for someone to join the team, or just want to trade ideas? [Let's talk](mailto:contato@thisux.tech).
 
 ## Systems
 
-<p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./systems-mobile.svg?v=7#static"/><source media="(prefers-reduced-motion: reduce)" srcset="./systems.svg?v=11#static"/><source media="(max-width: 600px)" srcset="./systems-mobile.svg?v=7"/><img src="./systems.svg?v=11" alt="Systems — product, ML & data, agents & machines" width="100%"/></picture>
-</p>
-
----
-
-## Selected work
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>agentpay | <small>agentic payments infra</small></h4>
-      <p>Authorization infrastructure for purchases made by AI agents.</p>
-      <ul>
-        <li>Deterministic mandates, policy validation and auditable flows for a buyer that isn't human.</li>
-        <li>Winner of the <b>NextWave Hackathon 2026, LATAM</b>.</li>
-      </ul>
-      <p><a href="https://github.com/pedroschott/hackatonyuno">repo</a> · <a href="https://nextwave-hackathon-2026.vercel.app/t/H3MDSM">live</a></p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-0b0c10?style=flat-square&logo=typescript&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Next.js-0b0c10?style=flat-square&logo=nextdotjs&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Next.js" />
-        <img src="https://img.shields.io/badge/MCP-0b0c10?style=flat-square&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="MCP" />
-        <img src="https://img.shields.io/badge/Supabase-0b0c10?style=flat-square&logo=supabase&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Supabase" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>correio elegante | <small>payments & product</small></h4>
-      <p>A tiny love-letter product that accidentally became a full payment system.</p>
-      <ul>
-        <li>Themed cards, media uploads and public links gated by payment.</li>
-        <li>Stripe + PagBank with webhook reconciliation, Express 5, Prisma.</li>
-      </ul>
-      <p><a href="https://github.com/thisux1/correioelegante3">repo</a> · <a href="https://correioelegante.studio">live</a></p>
-      <p>
-        <img src="https://img.shields.io/badge/React_19-0b0c10?style=flat-square&logo=react&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="React 19" />
-        <img src="https://img.shields.io/badge/Express-0b0c10?style=flat-square&logo=express&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Express" />
-        <img src="https://img.shields.io/badge/Prisma-0b0c10?style=flat-square&logo=prisma&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Prisma" />
-        <img src="https://img.shields.io/badge/Stripe-0b0c10?style=flat-square&logo=stripe&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Stripe" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>singular | <small>document intelligence</small></h4>
-      <p>A document parser that escalated into an asynchronous AI pipeline.</p>
-      <ul>
-        <li>Upload a PDF, get a structured quiz. Ingestion is a job, not a request.</li>
-        <li>BullMQ + Redis queues, Python OCR fallback, Ollama generation.</li>
-      </ul>
-      <p><a href="https://github.com/thisux1/Singular">repo</a></p>
-      <p>
-        <img src="https://img.shields.io/badge/Hono-0b0c10?style=flat-square&logo=hono&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Hono" />
-        <img src="https://img.shields.io/badge/PostgreSQL-0b0c10?style=flat-square&logo=postgresql&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/Drizzle-0b0c10?style=flat-square&logo=drizzle&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Drizzle" />
-        <img src="https://img.shields.io/badge/BullMQ-0b0c10?style=flat-square&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="BullMQ" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>oracle | <small>automation & ML</small></h4>
-      <p>A state-machine companion for EPIC RPG with local computer vision.</p>
-      <ul>
-        <li>Automates gameplay while a CNN solves captchas offline. No external vision APIs.</li>
-        <li>Textual TUI + FastAPI dashboard for live control.</li>
-      </ul>
-      <p><a href="https://github.com/thisux1/Oracle">repo</a></p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-0b0c10?style=flat-square&logo=python&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Python" />
-        <img src="https://img.shields.io/badge/TensorFlow_Lite-0b0c10?style=flat-square&logo=tensorflow&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="TensorFlow Lite" />
-        <img src="https://img.shields.io/badge/FastAPI-0b0c10?style=flat-square&logo=fastapi&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Textual-0b0c10?style=flat-square&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Textual" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>aeroglove | <small>embedded systems</small></h4>
-      <p>A glove that ended up flying a drone.</p>
-      <ul>
-        <li>ESP32-S3 reads the IMU, Madgwick fusion at 100 Hz.</li>
-        <li>Hand orientation becomes wireless flight commands over ESP-NOW, BLE config.</li>
-      </ul>
-      <p><a href="https://github.com/thisux1/AeroGlove">repo</a></p>
-      <p>
-        <img src="https://img.shields.io/badge/MicroPython-0b0c10?style=flat-square&logo=micropython&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="MicroPython" />
-        <img src="https://img.shields.io/badge/ESP32--S3-0b0c10?style=flat-square&logo=espressif&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="ESP32-S3" />
-        <img src="https://img.shields.io/badge/ESP--NOW-0b0c10?style=flat-square&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="ESP-NOW" />
-        <img src="https://img.shields.io/badge/BLE-0b0c10?style=flat-square&logo=bluetooth&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="BLE" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>realiza.vc | <small>product & ops</small></h4>
-      <p>An operating system for a mentorship program.</p>
-      <ul>
-        <li>Matching board, per-meeting registers and a computed traffic-light of pair health.</li>
-        <li>Supabase RLS scopes every row by role. Next.js 16, 54 migrations, public <code>/demo</code>.</li>
-      </ul>
-      <p><a href="https://github.com/thisux1/realiza.vc">repo</a> · <a href="https://metoria.realiza.vc/demo">live</a></p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js_16-0b0c10?style=flat-square&logo=nextdotjs&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Next.js 16" />
-        <img src="https://img.shields.io/badge/Supabase-0b0c10?style=flat-square&logo=supabase&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Supabase" />
-        <img src="https://img.shields.io/badge/TypeScript-0b0c10?style=flat-square&logo=typescript&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="TypeScript" />
-      </p>
-    </td>
-  </tr>
-</table>
-
----
+<picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px), (prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/systems-dark.svg?v=55acad52"/><img src="./art/systems-light.svg?v=22d5f72a" alt="What I use in products, intelligence, agents and machines"/></picture><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px), (prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/systems-dark.svg?v=55acad52#static"/><img src="./art/systems-light.svg?v=22d5f72a#static" alt=""/></picture><picture><source media="(min-width: 601px) and (max-width: 767px), (min-width: 881px), (prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/systems-narrow-dark.svg?v=a0339f84"/><img src="./art/systems-narrow-light.svg?v=5d1963c8" alt=""/></picture><picture><source media="(min-width: 601px) and (max-width: 767px), (min-width: 881px), (prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/systems-narrow-dark.svg?v=a0339f84#static"/><img src="./art/systems-narrow-light.svg?v=5d1963c8#static" alt=""/></picture>
 
 ## GitHub
 
-<div align="center">
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 480px)" srcset="./blank.svg?v=1" />
-  <source media="(max-width: 480px)" srcset="./blank.svg?v=1" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./cards/pair-880.svg?v=5#static" />
-  <img src="./cards/pair-880.svg?v=5" alt="GitHub Stats and Top Languages" width="100%" />
-</picture>
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (min-width: 481px)" srcset="./blank.svg?v=1" />
-  <source media="(min-width: 481px)" srcset="./blank.svg?v=1" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./cards/stats-350.svg?v=3#static" />
-  <img src="./cards/stats-350.svg?v=3" alt="GitHub Stats" width="100%" />
-</picture>
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (min-width: 481px)" srcset="./blank.svg?v=1" />
-  <source media="(min-width: 481px)" srcset="./blank.svg?v=1" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./cards/langs-350.svg?v=3#static" />
-  <img src="./cards/langs-350.svg?v=3" alt="Top Languages" width="100%" />
-</picture>
-</div>
+<picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px), (prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/numbers-dark.svg"/><img src="./art/numbers-light.svg" alt="Contributions, commits, pull requests, days in a row and most used languages"/></picture><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px), (prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/numbers-dark.svg#static"/><img src="./art/numbers-light.svg#static" alt=""/></picture><picture><source media="(min-width: 601px) and (max-width: 767px), (min-width: 881px), (prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/numbers-narrow-dark.svg"/><img src="./art/numbers-narrow-light.svg" alt=""/></picture><picture><source media="(min-width: 601px) and (max-width: 767px), (min-width: 881px), (prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/numbers-narrow-dark.svg#static"/><img src="./art/numbers-narrow-light.svg#static" alt=""/></picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 480px)" srcset="./cards/streak-350.svg#static" />
-    <source media="(max-width: 480px)" srcset="./cards/streak-350.svg" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="./cards/streak.svg#static?v=2" />
-    <img src="./cards/streak.svg?v=2" alt="GitHub contribution streak" width="100%"  loading="lazy" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 480px)" srcset="./cards/graph-520.svg#static" />
-    <source media="(max-width: 480px)" srcset="./cards/graph-520.svg" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="./cards/graph.svg#static?v=2" />
-    <img src="./cards/graph.svg?v=2" alt="Activity Graph" width="100%"  loading="lazy" />
-  </picture>
-</p>
-
----
+<picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px), (prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/activity-dark.svg"/><img src="./art/activity-light.svg" alt="Contributions per day in the last month"/></picture><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px), (prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/activity-dark.svg#static"/><img src="./art/activity-light.svg#static" alt=""/></picture><picture><source media="(min-width: 601px) and (max-width: 767px), (min-width: 881px), (prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/activity-narrow-dark.svg"/><img src="./art/activity-narrow-light.svg" alt=""/></picture><picture><source media="(min-width: 601px) and (max-width: 767px), (min-width: 881px), (prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/activity-narrow-dark.svg#static"/><img src="./art/activity-narrow-light.svg#static" alt=""/></picture>
 
 ## Find me
 
-<div align="center">
-  <a href="https://linkedin.com/in/thisux" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0b0c10?style=for-the-badge&logo=linkedin&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:thisux94@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0b0c10?style=for-the-badge&logo=gmail&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://thisux.tech" target="_blank">
-    <img src="https://img.shields.io/badge/thisux.tech-0b0c10?style=for-the-badge&logo=firefoxbrowser&logoColor=ff2a5f&labelColor=0b0c10&color=ff2a5f" alt="Portfolio" />
-  </a>
-</div>
+<p align="center">
+<a href="https://thisux.tech"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/link-site-dark.svg?v=21402562"/><img src="./art/link-site-light.svg?v=f4a46774" alt="thisux.tech"/></picture><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/link-site-dark.svg?v=21402562#static"/><img src="./art/link-site-light.svg?v=f4a46774#static" alt=""/></picture></a>
+<a href="https://www.linkedin.com/in/thisux"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/link-linkedin-dark.svg?v=89af81d7"/><img src="./art/link-linkedin-light.svg?v=3ae974db" alt="LinkedIn"/></picture><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/link-linkedin-dark.svg?v=89af81d7#static"/><img src="./art/link-linkedin-light.svg?v=3ae974db#static" alt=""/></picture></a>
+<a href="mailto:contato@thisux.tech"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/link-email-dark.svg?v=b8f8d7c5"/><img src="./art/link-email-light.svg?v=87ad7438" alt="Email"/></picture><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/link-email-dark.svg?v=b8f8d7c5#static"/><img src="./art/link-email-light.svg?v=87ad7438#static" alt=""/></picture></a>
+<a href="https://thisux.tech/cv/Thiago_Araujo_CV_EN.pdf"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/link-cv-dark.svg?v=65d11ec0"/><img src="./art/link-cv-light.svg?v=2beb95af" alt="Resume"/></picture><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./art/none.svg"/><source media="(prefers-color-scheme: dark)" srcset="./art/link-cv-dark.svg?v=65d11ec0#static"/><img src="./art/link-cv-light.svg?v=2beb95af#static" alt=""/></picture></a>
+</p>
